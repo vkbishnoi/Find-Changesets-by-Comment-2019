@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
     <Metadata>
-        <Identity Id="FindChangeset.60516088-097B-4223-A491-745B43AFB82A" Version="1.1" Language="en-US" Publisher="Vishal Bishnoi" />
+        <Identity Id="FindChangeset.2026.17E28B09-127A-460D-8EA2-4D93F3D90C72" Version="1.0" Language="en-US" Publisher="Vishal Bishnoi" />
         <DisplayName>Find Changeset By Comment 2026</DisplayName>
         <Description>This extension is used to find changesets that contain a specific phrase in a comment.</Description>
     </Metadata>
